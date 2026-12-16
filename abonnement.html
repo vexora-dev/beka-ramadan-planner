@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#6C151E"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="checkout.css"><title>Abonnement BEKA</title></head>
+<body>
+  <header class="header"><a class="brand" href="index.html"><span class="mark">ب</span><span><b>BEKA</b><small>RAMADAN PLANNER</small></span></a><a class="header-link" href="index.html">← Retour à l’accueil</a></header>
+  <main class="checkout-wrap">
+    <div class="checkout-intro"><p class="overline">VOTRE ESPACE BEKA</p><h1>Un mois pour avancer<br><em>avec intention.</em></h1><p>Choisissez votre abonnement et réglez par BaridiMob. Le renouvellement se fait manuellement chaque mois.</p></div>
+    <div class="checkout-grid">
+      <section class="checkout-card plan-card"><p class="overline">ABONNEMENT MENSUEL</p><h2>BEKA Ramadan Planner</h2><p class="plan-desc">L’essentiel pour organiser vos journées et garder le fil de vos intentions.</p><div class="price"><strong>2 000</strong><span>DZD <small>/ mois</small></span></div><ul><li>Planner quotidien sur 31 jours</li><li>Suivi des prières, du Coran et des adhkar</li><li>Objectifs et pauses de réflexion</li><li>Accès mobile, tablette et ordinateur</li></ul><div class="secure-note"><span>✦</span> Paiement manuel via BaridiMob. Aucun numéro de carte ni code secret ne vous sera demandé.</div></section>
+      <section class="checkout-card payment-card"><div class="steps-head"><span class="step-no">01</span><div><h2>Payer avec BaridiMob</h2><p>Suivez ces étapes dans l’application BaridiMob.</p></div></div><ol class="steps"><li><span>1</span><div><b>Ouvrez BaridiMob</b><small>Choisissez le transfert vers le compte du marchand.</small></div></li><li><span>2</span><div><b>Envoyez 2 000 DZD</b><small>Utilisez les coordonnées BEKA affichées ci-dessous.</small></div></li><li><span>3</span><div><b>Notez la référence</b><small>Gardez l’identifiant du transfert pour confirmer votre demande.</small></div></li></ol>
+        <div id="merchantDetails" class="merchant-details"></div>
+        <form id="paymentForm"><h3>Confirmer mon paiement</h3><label for="payerEmail">Adresse e-mail</label><input id="payerEmail" type="email" autocomplete="email" required placeholder="vous@exemple.com"><label for="paymentRef">Référence du transfert BaridiMob</label><input id="paymentRef" required maxlength="80" autocomplete="off" placeholder="Ex. : numéro de transaction"><p class="form-hint">Ne saisissez jamais votre code PIN, mot de passe ou code SMS à usage unique.</p><button class="btn btn-wine submit-btn" type="submit">Envoyer ma demande <span>←</span></button><div id="formStatus" role="status" aria-live="polite"></div></form>
+      </section>
+    </div>
+    <p class="checkout-foot">L’activation de l’abonnement intervient après vérification du transfert. <a href="planner.html">Découvrir le planner</a></p>
+  </main>
+  <script src="payment-config.js"></script><script src="checkout.js" defer></script>
+</body>
+</html>

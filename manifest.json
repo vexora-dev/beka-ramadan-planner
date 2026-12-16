@@ -1,0 +1,11 @@
+{
+  "name": "BEKA — Ramadan Planner",
+  "short_name": "BEKA Ramadan",
+  "description": "Your personal Ramadan worship and reflection planner.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F4ED",
+  "theme_color": "#6C151E",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

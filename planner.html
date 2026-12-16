@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#6C151E">
+  <meta name="description" content="مخطط رمضان BEKA: عبادتك، قرآنك، أهدافك وتأملاتك في تطبيق واحد.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>BEKA — مخطط رمضان</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" data-view="today" aria-label="BEKA, الصفحة الرئيسية"><span class="brand-mark">ب</span><span><b>BEKA</b><small data-i18n="planner">مخطط رمضان</small></span></button>
+      <div class="top-actions"><button class="icon-button" id="langToggle" aria-label="Changer de langue">FR</button><button class="icon-button" id="settingsButton" aria-label="الإعدادات">⚙</button></div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="view active" id="view-today" aria-labelledby="todayTitle"></section>
+      <section class="view" id="view-plan" aria-labelledby="planTitle"></section>
+      <section class="view" id="view-quran" aria-labelledby="quranTitle"></section>
+      <section class="view" id="view-goals" aria-labelledby="goalsTitle"></section>
+      <section class="view" id="view-reflect" aria-labelledby="reflectTitle"></section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navigation principale">
+      <button class="nav-item active" data-view="today"><span>◷</span><small data-i18n="today">اليوم</small></button>
+      <button class="nav-item" data-view="plan"><span>▦</span><small data-i18n="plan">الخطة</small></button>
+      <button class="nav-item" data-view="quran"><span>۞</span><small data-i18n="quran">القرآن</small></button>
+      <button class="nav-item" data-view="goals"><span>✧</span><small data-i18n="goals">أهدافي</small></button>
+      <button class="nav-item" data-view="reflect"><span>♡</span><small data-i18n="reflect">تأملاتي</small></button>
+    </nav>
+  </div>
+  <dialog id="settingsDialog" class="modal">
+    <form method="dialog" class="modal-card" id="settingsForm">
+      <button class="close-button" aria-label="Close">×</button>
+      <p class="eyebrow" data-i18n="personalSpace">مساحتك الخاصة</p><h2 data-i18n="settings">الإعدادات</h2>
+      <label class="field-label" for="startDate" data-i18n="ramadanStart">أول أيام رمضان</label><input id="startDate" type="date">
+      <p class="muted small" data-i18n="dateHint">اختياري — لتحديد اليوم الحالي تلقائياً.</p>
+      <div class="settings-actions"><button type="button" class="button button-soft" id="exportButton" data-i18n="export">تصدير بياناتي</button><label class="button button-soft import-label" for="importFile" data-i18n="import">استيراد نسخة</label><input type="file" id="importFile" accept="application/json" hidden></div>
+      <button type="button" class="text-button danger" id="resetButton" data-i18n="reset">إعادة ضبط بيانات التطبيق</button>
+      <button class="button button-primary full" data-i18n="done">تم</button>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
